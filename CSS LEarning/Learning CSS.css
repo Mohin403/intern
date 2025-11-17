@@ -1,0 +1,132 @@
+h1{
+    background color: #99999999;
+    text-align: center;
+    text-decoration:dotted;
+    font-style:;
+    
+}
+a{
+    color: black;
+    text-decoration: none;
+
+}
+a:visited{
+    color:violet;
+}
+a:hover{
+    color: brown;
+}
+a:active{
+    color: greenyellow;
+    font-weight: bold;
+    font-size: 25px;
+}
+a:focus{
+    color: burlywood;
+}
+a.button{
+    text-decoration: none;
+    background: red;
+    border: 2px solid red;
+    color: white;
+    padding: 5px 15px;
+    display: inline-block;
+    font-family: sans-serif;
+    border-radius: 35px;
+}
+a.button:hover{
+    background: rgba(255, 0, 0, 0.5);
+    color: black;
+}
+span{
+    display: block;
+    background: cadetblue;
+}
+div{
+    background: rgb(172, 4, 4);
+    color: aqua;
+    padding: 20px 5%;
+    width: 300px;
+    height: 200px;
+    overflow:auto;
+}
+.dropdown {
+  position:relative ;
+  background-color: aliceblue;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+a:hover {
+  color: red;
+}
+/* pseudo class and pseudo element */
+a:visited {
+  color: purple;
+}
+/* li:first-child {
+  color: red;
+}
+li:last-child {
+  color: red;
+} */
+li:nth-child(2n + 2) {
+  color: blue;
+}
+
+body {
+  background: aquamarine;
+  background-image: url(bg2.jpg);
+  background-size: 200px 200px;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+body::before {
+  content: 'Element';
+  background-image: url(bg2.jpg);
+  background-size: 100px 300px;
+}
+body::after {
+  content: 'Element';
+  background-image: url(bg2.jpg);
+  background-size: 100px 300px;
+}
+p::first-line {
+  color: brown;
+  font-weight: bold;
+  font-size: 35px;
+}
+p::first-letter {
+  font-size: 65px;
+}
+p::selection {
+  background: #ee5a24;
+  color: #fff;
+}
+#grad1 {
+  height: 200px;
+  background-color: red; /* For browsers that do not support gradients */
+  background-image: linear-gradient(to bottom, red, yellow);
+}
+.container {
+  display: flex;
+  flex-direction: row-reverse;
+  background-color: DodgerBlue;
+}
+
+.container div {
+  background-color: #f1f1f1;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;  
+  font-size: 30px;

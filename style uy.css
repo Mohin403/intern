@@ -1,0 +1,68 @@
+html{
+    height: 100%;
+}
+body{
+    background-image: url(logo.jpeg);
+    background-attachment: fixed;
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+
+}
+footer{
+    color: blueviolet;
+}
+
+.bg{
+    background-color: plum;
+}
+.writting{
+    color: white;
+}
+.para{
+    color: olivedrab;
+}
+header{
+    background-color: palegreen;
+    
+}
+.stylehead2{
+    color: rgba(216, 112, 147, 0.525);
+    background-color: antiquewhite;
+}
+.seconddiv{
+    background-image: url(image.png);
+    background-size: 150px 150px;
+    background-repeat: repeat-x;
+    background-repeat: repeat-x;
+    background-repeat: no-repeat;
+    background-position:bottom center;
+    background: lightpink;
+    font-family:monospace;
+    text-shadow:darkolivegreen;
+}
+h1{
+    /* border-style:outset;
+    border-width: 10px;
+    border-color: rgba(120, 3, 120, 0.827);
+    border-radius: 50px; */
+    border-bottom: 5px groove rgba(40, 3, 40, 0.929) 
+}
+h2{
+    color: orange;
+    text-align: center;
+}
+.p1{
+    text-align: center;
+}
+.h2nd{
+    color: black;
+    direction:rtl;
+    unicode-bidi: bidi-override;
+    letter-spacing: 3px;
+}
+a{
+    text-decoration:overline underline;
+}

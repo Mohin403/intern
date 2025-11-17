@@ -1,0 +1,48 @@
+*{
+  margin: 0;
+}
+body{
+    background-color: cornsilk;
+}
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: rgba(122, 226, 43, 0.649);
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+.headingstyle{
+    width: 100%;
+    background-color: black;
+}
+ul li{
+    display: inline-block;
+}
+aside{
+  padding: 25px 30px;
+  background: greenyellow;
+  flex-basis: 38%;
+}
+section{
+  display: flex;
+  justify-content: space-between;    
+}
+.division{
+  width: 60%;
+  background: pink;
+  flex-basis: 60%;
+}
+footer{
+  background: rgb(49, 30, 1);
+  
+}

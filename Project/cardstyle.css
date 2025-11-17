@@ -1,0 +1,48 @@
+body{
+    max-width: 1170;
+    background-color: bisque;
+    margin: 0 auto;
+}
+.card-section{
+    te
+}
+.card_container{
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 300px;
+    border: 2.5px solid rgb(84, 41, 4);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 10px 10px 10px rgb(124, 122, 122);
+}
+.card h3{
+    font-size: 1.25em;
+    font-weight: 700;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+
+}
+
+.card:hover{
+    background-color: rgb(117, 219, 185);
+    transition: 0.30s;
+    
+}
+button{
+    background-color: rgb(116, 229, 229);
+    padding: 10px 30px;
+    
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(6, 86, 86);
+    transition: 0.8s;
+}   

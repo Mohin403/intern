@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Second page of learning html</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="icon/x-icon" href="./image.ico">
+    </head>
+    <body>
+       
+        <header class="two title">
+            <h1 style="text-align: center; color: brown;">This is Second page</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="">Gallery</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+        <section>
+            <div class="division">
+                <h2>This is Title</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi nemo commodi, hic maiores delectus pariatur, iure assumenda odio eos in ratione iusto aut molestiae similique voluptate tempore natus numquam dolore.</p>
+
+            </div>
+            <aside>
+                <h2>Latest Post</h2>
+                <ul>
+                    <li><a href="">latest Post</a></li>
+                    <li><a href="">latest Post</a></li>
+                    <li><a href="">latest Post</a></li>
+                    <li><a href="">latest Post</a></li>
+                </ul>
+            </aside>
+        </section>
+        <form>
+            <legend>Form</legend>
+            <label for="" class="block">Name :</label>
+            <input type="text" placeholder="Enter yout name">
+            
+
+            <label for="email" class="block">Email :</label>
+            <input type="email" placeholder="Enter your email"> 
+            <input type="submit" value="Send the information" class="block">
+            <label for="">HTML</label> 
+            <input type="checkbox"><br>
+            <label for="">CSS</label>
+            <input type="checkbox"><br>
+            <label for="">Adress :</label><br>
+            <textarea name="message" rows="4" cols="40" placeholder="Write your message here"></textarea><br>
+            <label for="">Country :</label>
+            <select name="country">
+                <option value="bd">Bangladesh</option>
+                <option value="in">India</option>
+                <option value="us">USA</option>
+                <option value="pak">Pakistan</option>
+            </select>
+            <select>
+                <optgroup label="Asia">
+                    <option>Bangladesh</option>
+                    <option>Bhutan</option>
+                    <option>India</option>
+                    <option>Pakistan</option>
+                    <option>Nepal</option>
+                    <option>Maldives</option>
+                    <option>Singapore</option>
+                </optgroup>
+                <optgroup label="Europe">
+                    <option>England</option>
+                    <option>Neatherland</option>
+                    <option>Germany</option>
+                    <option>Scottland</option>
+                    <option>Italy</option>
+                    <option>France</option>
+                    <option>Austria</option>
+                    <option>Belgium</option>
+                </optgroup>
+                <optgroup label="Austria/Oceania">
+                    <option>Australia</option>
+                    <option>Newzealand</option>
+                    <option>Fiji</option>
+                    <option>Kinbati</option>
+                    <option>Papua New Guine</option>
+                    <option>Vanatu</option>
+                    <option>Marshall Island</option>
+                    <option>Microneshia</option>
+                </optgroup>      
+            </select>
+            <fieldset>
+                <legend>Personal Info</legend>
+                <label>Name: <input type="text" name="name"></label><br>
+                <label>Age: <input type="number" name="age"></label><br>
+                <label>Date of Birth: <input type="datetime-local"></label>
+            </fieldset>
+            <input list="browsers" name="browser" placeholder="Choose a browser">
+            <datalist id="browsers">
+                <option value="Chrome">
+                <option value="Firefox">
+                <option value="Edge">
+
+            </datalist>
+            <label>Uploading file:</label>
+            <progress value="70" max="100"></progress>
+
+            
+            
+        </form>
+        <video controls width="200px">
+            <source src="video.mp4">
+        </video><br>
+        <object data="Bilashi choto golpo.pdf" type="application/pdf" width="400" height="300"></object>
+        <details>
+            <summary>Click to see more info</summary>
+            <p>This is hidden content that becomes visible when expanded.</p>
+        </details>
+        <dialog id="myDialog">
+            <p>This is a dialog box!</p>
+            <button onclick="document.getElementById('myDialog').close()">Close</button>
+        </dialog>
+
+        <button onclick="document.getElementById('myDialog').showModal()">Open Dialog</button>
+        <p>
+
+        
+    </body>
+
+</html>

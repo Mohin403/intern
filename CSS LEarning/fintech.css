@@ -1,0 +1,37 @@
+*{
+    background-color: rgb(191, 227, 227);
+}
+.logo{
+    display: flex;
+    margin-left: 5%;
+    width: 150px;
+    margin-top: 2%;
+}
+nav{
+    
+    display: flex;                /* places logo and menu side by side */
+    align-items: center;          /* vertically center items */
+    justify-content: space-between; /* space between logo & menu */
+    padding: 10px 30px;
+}
+.menu {
+      display: flex;
+      gap: 100px;           /* space between menu items */
+    }
+.menu a{
+    text-decoration: none;
+    padding: 20px
+}
+a.button{
+    text-decoration: none;
+    background: rgb(81, 155, 184);
+    border: 2px solid rgb(103, 152, 183);
+    color: white;
+    padding: 25px 25px;
+    margin: 25px 25 px;
+    display: inline-block;
+    font-family: sans-serif;
+    border-radius: 20px;
+
+   
+}

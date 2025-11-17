@@ -1,0 +1,145 @@
+*{
+  margin: 0;
+}
+body{
+    background: gainsboro ;
+}
+table{
+    font-family: "Courier New", Courier, monospace;
+    border-collapse: collapse; 
+}
+td, 
+th{
+ border-style: outset ;*(giving border)
+}
+th {
+  text-align: middle;
+}
+tr:nth-child(odd) {
+  background-color: cyan;
+}
+tr:nth-child(even) {
+  background-color: #D6EEEE;
+}
+ul{
+    list-style-type: square;
+} 
+iframe{
+    border: 0;
+
+}
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: blueviolet;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+/* <style>
+a:link, a:visited {
+  background-color: #f44336;
+  color: white;
+  padding: 15px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: red;
+}
+</style> */
+/* div {
+  width: 30%;;
+  margin: auto;
+  background-color: #FFF4A3;
+} */
+/* mycontainer {
+  width:100%;
+  overflow:auto;
+}
+.mycontainer div {
+  width:33%;
+  float:left; */
+
+div {
+  width:33%;  
+  display:inline-block;
+}
+.note {
+  font-size: 120%;
+  color: red;
+}
+ul{
+    margin: 0 0 15px;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+ul li{
+    display: inline-block;
+}
+ul li a {
+    color: black;
+    background-color: brown;
+    padding: 10px 25px;
+}
+
+.two {
+    background-color: aqua;
+    width: 100%;
+    padding: 20px;
+    margin-bottom:20px ;
+
+}
+.title{
+    font-family: cursive;
+    font-size: 20px;
+}
+.block{
+    display: block;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    background: #74b65e;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: brown;
+    font-weight: bold;
+}
+aside{
+    padding: 25px 30px;
+    background: greenyellow;
+    flex-basis: 38%;
+    
+}
+section{
+  display: flex;
+  justify-content: space-between;
+}
+.division{
+  background: pink;
+  flex-basis: 60%;
+}
